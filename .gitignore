@@ -1,0 +1,33 @@
+# Virtual Environment
+vjepa_dp_env/
+.env
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Checkpoints & Models
+checkpoints/
+*.pt
+*.pth
+
+# Data
+data/
+*.zarr
+pusht.zip
+
+# Evaluation Outputs & Media
+pusht_eval_output/
+media/
+*.mp4
+
+# IDE Data
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
